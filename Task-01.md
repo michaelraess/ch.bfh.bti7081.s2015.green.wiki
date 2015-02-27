@@ -1,10 +1,13 @@
-# Task 01
+# Brainstorming
 
-## Split up of tasks:
+**Target Users**
+* Doktoren
+* Pflegepersonal
+* Sozialarbeiter
+* Sekretariat 
 
-### Read
-
-### Present 
-Alain Keusen
-
-### etc
+**Key Features**
+* Patienten Monitoring/History
+* User/Rollen-Management
+* Patienten Eigenschaften
+* Reporting 
